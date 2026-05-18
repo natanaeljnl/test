@@ -1,0 +1,8 @@
+config.py
+venv/
+resultados/
+__pycache__/
+*.pyc
+.DS_Store
+*.xlsx
+*.csv
